@@ -18,11 +18,5 @@ public class GuerreroCrisolEditorTarget : TargetRules
             "CrisolCore",
             "CrisolEnemies"
         });
-
-        // Use unique build environment to allow custom settings
-        BuildEnvironment = TargetBuildEnvironment.Unique;
-
-        // Enable extra debugging for editor
-        bDebugBuildsActuallyUseDebugCRT = true;
     }
 }

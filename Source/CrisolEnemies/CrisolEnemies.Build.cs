@@ -34,8 +34,5 @@ public class CrisolEnemies : ModuleRules
             "Slate",
             "SlateCore"
         });
-
-        // Enable optimizations
-        PublicDefinitions.Add("CRISOLENEMIES_API=1");
     }
 }

@@ -35,8 +35,5 @@ public class CrisolCore : ModuleRules
             "SlateCore",
             "UMG"
         });
-
-        // Enable optimizations
-        PublicDefinitions.Add("CRISOLCORE_API=1");
     }
 }
