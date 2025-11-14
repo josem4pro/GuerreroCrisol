@@ -1,0 +1,44 @@
+{
+    "FileVersion": 3,
+    "EngineAssociation": "5.4",
+    "Category": "Games",
+    "Description": "El Crisol del Guerrero - RL Training Environment for Combat AI",
+    "Modules": [
+        {
+            "Name": "GuerreroCrisol",
+            "Type": "Runtime",
+            "LoadingPhase": "Default",
+            "AdditionalDependencies": [
+                "Engine",
+                "Core",
+                "CoreUObject"
+            ]
+        },
+        {
+            "Name": "CrisolCore",
+            "Type": "Runtime",
+            "LoadingPhase": "Default",
+            "AdditionalDependencies": [
+                "Engine",
+                "Core",
+                "CoreUObject"
+            ]
+        },
+        {
+            "Name": "CrisolEnemies",
+            "Type": "Runtime",
+            "LoadingPhase": "Default",
+            "AdditionalDependencies": [
+                "Engine",
+                "Core",
+                "CoreUObject",
+                "AIModule"
+            ]
+        }
+    ],
+    "TargetPlatforms": [
+        "Linux",
+        "Windows"
+    ],
+    "EpicSampleNameHash": "0"
+}

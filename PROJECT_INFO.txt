@@ -1,0 +1,18 @@
+GuerreroCrisol Project Information
+===================================
+
+Created: vie 14 nov 2025 03:45:48 -03
+Script Version: 1.0
+Target Engine: Unreal Engine 5.4
+
+Project Root: /home/jose/GAMES/GuerreroCrisol
+Modules: GuerreroCrisol, CrisolCore, CrisolEnemies
+
+Status: Ready for compilation
+
+Next Steps:
+1. Generate project files
+2. Build the project
+3. Open in UE5 Editor
+
+For detailed instructions, see README.md
